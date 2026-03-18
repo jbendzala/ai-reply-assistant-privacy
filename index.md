@@ -4,7 +4,7 @@
 
 ## Overview
 
-AI Reply Assistant ("the App") helps you generate smart reply suggestions for your conversations. This policy explains what data we collect, how we use it, and your rights.
+ReplyGen ("the App") helps you generate smart reply suggestions for your conversations. This policy explains what data we collect, how we use it, and your rights.
 
 ## What We Collect
 
